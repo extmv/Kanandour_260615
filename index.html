@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Kan An Dour — Le chant de l'eau. Kayak de mer sur la Ria d'Etel et kayak de rivière sur le Scorff. Locoal-Mendon · Plouay, Morbihan."/>
+  <title>Kan An Dour — Le chant de l'eau · Kayak Ria d'Etel & Scorff</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,200;0,400;0,600;0,700;0,800;1,200;1,400&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#accueil" class="brand">
+      <div class="brand-icon">
+        <svg viewBox="0 0 44 32" fill="none">
+          <path d="M3 22 C10 8 22 3 41 12" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/>
+          <path d="M22 16 L32 3 M22 16 L13 26" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="22" cy="16" r="3.5" fill="currentColor" opacity="0.5"/>
+          <path d="M2 26 Q14 22 22 24 Q30 26 42 22" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" opacity="0.35"/>
+        </svg>
+      </div>
+      <div class="brand-name">
+        <span class="brand-main">Kan An Dour</span>
+        <span class="brand-sub">Le chant de l'eau · Slow trip en Kayak</span>
+      </div>
+    </a>
+    <nav>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#presentation" class="nav-link">Présentation</a></li>
+        <li><a href="#mer" class="nav-link">Mer</a></li>
+        <li><a href="#riviere" class="nav-link">Rivière</a></li>
+        <li><a href="#projet" class="nav-link">Projet sur mesure</a></li>
+        <li><a href="#partenaires" class="nav-link">Partenaires</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <a href="tel:+33615943454" class="nav-tel"><i class="fa-solid fa-phone"></i><span>06 15 94 34 54</span></a>
+      <a href="#projet" class="nav-cta">Projet sur mesure</a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="mob-overlay" id="mobOverlay"></div>
+
+<main>
+
+<section class="hero" id="accueil">
+  <div class="hero-bg"><div class="hero-overlay"></div></div>
+  <div class="hero-body">
+    <div class="hero-eyebrow h-anim delay-0"><span class="eyebrow-dot"></span>Ria d'Etel · Scorff · Morbihan, Bretagne</div>
+    <h1 class="hero-headline h-anim delay-1">
+      <span class="hl-thin">Kan An Dour</span>
+      <em class="hl-em">Le chant de l'eau</em>
+    </h1>
+    <p class="hero-tagline h-anim delay-2">L'eau chante, et le kayak devient l'instrument qui porte ses mélodies.<br class="br-d"/>Chaque coup de pagaie est une note, chaque vague une strophe.</p>
+    <div class="hero-actions h-anim delay-3">
+      <a href="#mer" class="btn btn-jade"><i class="fa-solid fa-water"></i>Découvrir la Mer</a>
+      <a href="#projet" class="btn btn-ghost">Projet sur mesure<i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="hero-kpis h-anim delay-4">
+      <div class="kpi"><b>50<sup>+</sup></b><span>Ans d'expérience</span></div>
+      <div class="kpi-sep"></div>
+      <div class="kpi"><b>35 km</b><span>de côtes à explorer</span></div>
+      <div class="kpi-sep"></div>
+      <div class="kpi"><b>Natura</b><span>2000 · Sites classés</span></div>
+    </div>
+  </div>
+  <a href="#presentation" class="scroll-cue"><div class="scroll-line"></div><span>Découvrir</span></a>
+  <div class="hero-cert"><i class="fa-solid fa-medal"></i><span>Moniteur Diplômé d'État</span></div>
+</section>
+
+<section class="section pres-section" id="presentation">
+  <div class="container">
+    <div class="pres-layout">
+
+      <div class="pres-media r-left">
+        <div class="pres-photo-frame">
+          <div class="pres-photo" style="background-image:url('images/ria_cado.jpg')" role="img" aria-label="La Ria d'Etel, Saint-Cado"></div>
+          <div class="pres-photo-deco"></div>
+        </div>
+        <div class="pres-badge-float">
+          <i class="fa-solid fa-compass"></i>
+          <div><b>Locoal-Mendon · Plouay</b><span>Morbihan, Bretagne</span></div>
+        </div>
+      </div>
+
+      <div class="pres-copy r-right">
+        <p class="section-eyebrow">Morbihan · Bretagne</p>
+        <h2 class="section-h2"><em>Le chant de l'eau</em></h2>
+        <p class="pres-lead">L'eau chante, et le kayak devient l'instrument qui porte ses mélodies. Chaque coup de pagaie est une note, chaque vague une strophe, chaque courant une voix dans un chœur infini.</p>
+        <p class="pres-body">En mer, le chant est iodé et salé — une symphonie sauvage, où chaque note est une promesse d'aventure. Sur les rivières, il devient brumeux et doux, comme une berceuse murmurée by les hêtres centenaires. Embarquez pour plonger dans une aventure unique où les paysages marins se mêlent à la douceur de la campagne environnante.</p>
+        <br/><p class="pres-body">Vous découvrirez un patrimoine naturel exceptionnel, classé parmi les plus beaux sites de Bretagne.</p>
+        <ul class="pres-pillars">
+          <li><i class="fa-solid fa-water-ladder"></i> La Ria d'Etel — site classé Natura 2000</li>
+          <li><i class="fa-solid fa-tree"></i> La vallée du Scorff, site classé Natura 2000</li>
+          <li><i class="fa-solid fa-shield-halved"></i> Plus de 50 ans d'expérience en kayak</li>
+          <li><i class="fa-solid fa-leaf"></i> Une expertise au service de votre plaisir</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="section mer-section bg-deep" id="mer">
+  <div class="container">
+
+    <div class="section-head center">
+      <p class="section-eyebrow light">Kayak de Mer</p>
+      <h2 class="section-h2 light">La Ria d'Etel, <em>un terrain de jeu infini</em></h2>
+      <p class="section-sub light">Les 35 km de côtes de cette petite mer intérieure vous offrent des panoramas à couper le souffle.</p>
+    </div>
+
+    <div class="mer-transverse r-card">
+      <i class="fa-solid fa-circle-info"></i>
+      <p>Accompagné d'un guide diplômé, vous bénéficierez de conseils techniques, du confort et de la performance de kayaks pontés stables, des règles de sécurité et d'anecdotes captivantes sur l'histoire, la faune et la flore. Selon la marée, les conditions météorologiques et l'attente des clients, le lieu d'embarquement le plus opportun sera défini.</p>
+    </div>
+
+    <div class="mer-cards">
+
+      <article class="mer-card r-card">
+        <div class="mc-img" style="background-image:url('images/ria_saint_cado_ilot.jpg')" role="img" aria-label="Îlot de Saint-Cado, Ria d'Etel"></div>
+        <div class="mc-body">
+          <div class="mc-tag">½ journée</div>
+          <h3>Randonnée Ria d'Etel</h3>
+          <p>Plongez dans l'univers préservé de la Ria d'Etel à travers ses sillons. Une randonnée encadrée parfaite pour les débutants mais aussi pour les amateurs de courants.</p>
+          <p class="mc-detail">Explorez les criques, les presqu'îles, les îlots, les marais, les pinèdes, les prés salés de la presqu'île de la Forest, le Verdon, Néguan, les îles de Saint-Cado, de Nihen, de Riec'h, Mané Véchen, du Nohic.</p>
+          <ul class="mc-specs">
+            <li><i class="fa-regular fa-clock"></i> 2h30 dont 2h sur l'eau</li>
+            <li><i class="fa-solid fa-water"></i> Adapté à la marée</li>
+            <li><i class="fa-solid fa-dove"></i> Faune et flore préservées</li>
+            <li><i class="fa-solid fa-person-swimming"></i> Accessible débutants & amateurs de courants</li>
+          </ul>
+          <div class="mc-price">
+            <span><b>40 €</b> adulte</span>
+            <span><b>−50 %</b> pour les mineurs en famille</span>
+          </div>
+          <a href="#contact-form" class="btn btn-jade btn-sm">Réserver</a>
+        </div>
+      </article>
+
+      <article class="mer-card r-card">
+        <div class="mc-img mc-img-top" style="background-image:url('images/ria_pont_lorois.jpg')" role="img" aria-label="La veine du Pont Lorois, Ria d'Etel"></div>
+        <div class="mc-body">
+          <div class="mc-tag mc-tag-full">Journée complète</div>
+          <h3>Le Secret des Marées Gourmandes</h3>
+          <p>Une aventure nature au cœur de la Ria d'Etel selon la marée, pour une immersion nature à la grande diversité.</p>
+          <p class="mc-detail">Au nord, des pinèdes, des landes en contact avec les végétations de prés salés. Au sud, des roches, des falaises, des landes, des cordons dunaires brassés by les courants.</p>
+          <ul class="mc-specs">
+            <li><i class="fa-regular fa-clock"></i> 9h30 – 16h30</li>
+            <li><i class="fa-solid fa-water"></i> Adapté à la marée</li>
+            <li><i class="fa-solid fa-dove"></i> Faune et flore préservées</li>
+            <li><i class="fa-solid fa-utensils"></i> Pique-nique à prévoir ou en supplément panier gourmand local du guide</li>
+          </ul>
+          <div class="mc-price">
+            <span><b>75 €</b> adulte</span>
+            <span><b>−50 %</b> pour les mineurs en famille</span>
+          </div>
+          <a href="#contact-form" class="btn btn-jade btn-sm">Réserver</a>
+        </div>
+      </article>
+
+      <article class="mer-card r-card">
+        <div class="mc-img" style="background-image:url('images/sunset_ria.jpg')" role="img" aria-label="Coucher de soleil sur la Ria d'Etel"></div>
+        <div class="mc-body">
+          <div class="mc-tag mc-tag-sunset">Coucher de soleil</div>
+          <h3>Balade Crépusculaire</h3>
+          <p>Embarquez avant le coucher du soleil pour une balade envoûtante qui se terminera au crépuscule, moment où la Ria d'Etel se pare de couleurs somptueuses.</p>
+          <p class="mc-detail">Reflets dorés sur l'eau, ambiance paixful et lumières changeantes à chaque instant. Une immersion totale dans la sérénité de la Ria, loin de l'agitation diurne.</p>
+          <ul class="mc-specs">
+            <li><i class="fa-solid fa-sun"></i> Départ avant le couchant</li>
+            <li><i class="fa-solid fa-water"></i> Adapté à la marée</li>
+            <li><i class="fa-solid fa-dove"></i> Faune et flore préservées</li>
+            <li><i class="fa-solid fa-utensils"></i> En supplément : panier gourmand local du guide</li>
+            <li><i class="fa-solid fa-star"></i> Ambiance unique</li>
+          </ul>
+          <div class="mc-price">
+            <span><b>40 €</b> adulte</span>
+            <span><b>−50 %</b> pour les mineurs en famille</span>
+          </div>
+          <a href="#contact-form" class="btn btn-jade btn-sm">Réserver</a>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="autres-section r-card">
+      <div class="autres-header">
+        <i class="fa-solid fa-map"></i>
+        <div>
+          <strong>Et bien d'autres itinéraires…</strong>
+          <p>L'Océan, la presqu'île, la baie de Quiberon, la Laïta, l'Aven, des bivouacs inoubliables. Basé dans le Morbihan, disponible sur tout le Grand Ouest et selon le projet sur toute la France.</p>
+        </div>
+        <a href="#projet" class="btn btn-jade btn-sm">Projet sur mesure</a>
+      </div>
+      <div class="autres-photos">
+        <div class="ap-item">
+          <div class="ap-img" style="background-image:url('images/beach.jpg')" role="img" aria-label="Kayaks sur une plage bretonne"></div>
+          <span>Littoral breton</span>
+        </div>
+        <div class="ap-item">
+          <div class="ap-img" style="background-image:url('images/aurora.jpg')" role="img" aria-label="Lever du jour en kayak avec des cygnes"></div>
+          <span>Slow trip aurore</span>
+        </div>
+        <div class="ap-item">
+          <div class="ap-img" style="background-image:url('images/riviere_matin.jpg')" role="img" aria-label="Matin brumeux sur la rivière Elle"></div>
+          <span>Rivière de l'aube</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="section riv-section" id="riviere">
+  <div class="container">
+    <div class="riv-layout">
+
+      <div class="riv-copy r-left">
+        <p class="section-eyebrow">Kayak de Rivière</p>
+        <h2 class="section-h2">Le Scorff, sa vallée,<br/><em>ses saumons et ses loutres</em></h2>
+        <p class="riv-lead">Sur la rivière, le chant devient brumeux et doux, comme une berceuse murmurée by les hêtres centenaires. Basé dans la forêt de Pont Calleck, je vous guide sur le Scorff et bien au-delà.</p>
+        <p class="riv-body">Slow trip au fil de l'eau ou descente slalomée engagée, la rivière offre mille visages selon la saison et le niveau. Chaque méandre révèle un paysage, chaque rapide une émotion.</p>
+        <ul class="riv-features">
+          <li><i class="fa-solid fa-water"></i> Scorff · Elle</li>
+          <li><i class="fa-solid fa-route"></i> Slow trip ou descente slalomée engagée</li>
+          <li><i class="fa-solid fa-sun"></i> Sorties aurore & brume matinale</li>
+          <li><i class="fa-solid fa-map-location-dot"></i> 3 parcours différents avec leurs charmes</li>
+        </ul>
+        <a href="#projet" class="btn btn-jade">Organiser ma sortie rivière</a>
+      </div>
+
+      <div class="riv-photos r-right">
+        <div class="riv-grid-all">
+          <div class="riv-p riv-p-wide" style="background-image:url('images/scorff_bas.jpg')" role="img" aria-label="Kayak sur le Scorff, forêt de Pont Calleck"></div>
+          <div class="riv-p" style="background-image:url('images/scorff_carriere.jpg')" role="img" aria-label="La carrière du Scorff en automne"></div>
+          <div class="riv-p" style="background-image:url('images/elle_pucelle.jpg')" role="img" aria-label="La rivière Elle, arbre majestueux"></div>
+          <div class="riv-p" style="background-image:url('images/scorff_pont_calleck.jpg')" role="img" aria-label="Arbre moussu au bord du Scorff, Pont Calleck"></div>
+          <div class="riv-p" style="background-image:url('images/scorff_hetre.jpg')" role="img" aria-label="Hêtre centenaire au bord du Scorff"></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="section tarifs-section" id="tarifs">
+  <div class="container">
+    <div class="section-head center">
+      <p class="section-eyebrow">Tarification</p>
+      <h2 class="section-h2">Des tarifs <em>simples & transparents</em></h2>
+      <p class="section-sub">Matériel fourni, encadrement professionnel et assurance inclus dans tous les tarifs.</p>
+    </div>
+    <div class="tarifs-grid">
+
+      <div class="tarif-tile r-card">
+        <div class="tt-icon"><i class="fa-solid fa-water"></i></div>
+        <h3 class="tt-name">½ Journée Mer</h3>
+        <p class="tt-sub">Randonnée Ria d'Etel</p>
+        <div class="tt-prices">
+          <div class="tt-price-row"><span>Adulte</span><strong>40 €</strong></div>
+          <div class="tt-price-row tt-mineur"><span>-50% pour les mineurs en famille</span></div>
+        </div>
+        <ul class="tt-incl">
+          <li><i class="fa-solid fa-check"></i> 2h30 dont 2h sur l'eau</li>
+          <li><i class="fa-solid fa-check"></i> Kayak ponté fourni</li>
+          <li><i class="fa-solid fa-check"></i> Guide diplômé d'État</li>
+          <li><i class="fa-solid fa-check"></i> Matériel de sécurité</li>
+        </ul>
+        <a href="#contact-form" class="btn btn-outline-tile">Réserver</a>
+      </div>
+
+      <div class="tarif-tile tarif-tile-star r-card">
+        <div class="tt-star-tag">Le plus complet</div>
+        <div class="tt-icon"><i class="fa-solid fa-sun"></i></div>
+        <h3 class="tt-name">Journée Mer</h3>
+        <p class="tt-sub">Le Secret des Marées Gourmandes</p>
+        <div class="tt-prices">
+          <div class="tt-price-row"><span>Adulte</span><strong>75 €</strong></div>
+          <div class="tt-price-row tt-mineur"><span>-50% pour les mineurs en famille</span></div>
+        </div>
+        <ul class="tt-incl">
+          <li><i class="fa-solid fa-check"></i> 9h30 → 16h30</li>
+          <li><i class="fa-solid fa-check"></i> Immersion nature complète</li>
+          <li><i class="fa-solid fa-check"></i> Guide diplômé d'État</li>
+          <li><i class="fa-solid fa-check"></i> Pique-nique ou panier gourmand</li>
+        </ul>
+        <a href="#contact-form" class="btn btn-jade">Réserver</a>
+      </div>
+
+      <div class="tarif-tile r-card">
+        <div class="tt-icon"><i class="fa-regular fa-moon"></i></div>
+        <h3 class="tt-name">Coucher de Soleil</h3>
+        <p class="tt-sub">Balade crépusculaire</p>
+        <div class="tt-prices">
+          <div class="tt-price-row"><span>Adulte</span><strong>40 €</strong></div>
+          <div class="tt-price-row tt-mineur"><span>-50% pour les mineurs en famille</span></div>
+        </div>
+        <ul class="tt-incl">
+          <li><i class="fa-solid fa-check"></i> Départ avant le couchant</li>
+          <li><i class="fa-solid fa-check"></i> Lumières dorées sur l'eau</li>
+          <li><i class="fa-solid fa-check"></i> Guide diplômé d'État</li>
+          <li><i class="fa-solid fa-check"></i> Ambiance unique</li>
+        </ul>
+        <a href="#contact-form" class="btn btn-outline-tile">Réserver</a>
+      </div>
+
+      <div class="tarif-tile r-card">
+        <div class="tt-icon"><i class="fa-solid fa-compass"></i></div>
+        <h3 class="tt-name">Projet sur Mesure</h3>
+        <p class="tt-sub">Bivouac · Multi-jours · Expédition</p>
+        <div class="tt-prices">
+          <div class="tt-price-row tt-price-devis"><strong>Sur devis</strong></div>
+        </div>
+        <ul class="tt-incl">
+          <li><i class="fa-solid fa-check"></i> Océan, Quiberon, Laïta, Aven…</li>
+          <li><i class="fa-solid fa-check"></i> Bivouac kayak multi-jours</li>
+          <li><i class="fa-solid fa-check"></i> Grand Ouest & France entière</li>
+          <li><i class="fa-solid fa-check"></i> Parcours entièrement personnalisé</li>
+        </ul>
+        <a href="#projet" class="btn btn-outline-tile">Nous contacter</a>
+      </div>
+
+    </div>
+    <p class="tarifs-note r-card">
+      <i class="fa-solid fa-circle-info"></i>
+      Basé dans le Morbihan, disponible sur tout le Grand Ouest et selon le projet sur toute la France. Tarif Famille Mineur : -50 % du tarif adulte.
+    </p>
+  </div>
+</section>
+
+<section class="section projet-section bg-deep" id="projet">
+  <div class="container">
+    <div class="projet-layout">
+
+      <div class="projet-left">
+        <p class="section-eyebrow light">Aventure personnalisée</p>
+        <h2 class="section-h2 light">Projet sur mesure ?<br/><em>Envie d'aventure différente ?</em></h2>
+        <p class="projet-intro">Avec une expérience Mer significative en kayak, en surfski, en waveski et en rivière, je construis avec vous une aventure qui vous ressemble — en mer ou en rivière, à la journée ou en séjour itinérant avec bivouac.</p>
+
+        <div class="projet-photos">
+          <div class="pp-item">
+            <div class="pp-img" style="background-image:url('images/seal.jpg')" role="img" aria-label="Rencontre avec un phoque en kayak de mer"></div>
+            <span>Faune marine</span>
+          </div>
+          <div class="pp-item">
+            <div class="pp-img" style="background-image:url('images/tarn_rapids2.jpg')" role="img" aria-label="Cascades du Tarn, descente engagée"></div>
+            <span>Cascades du Tarn</span>
+          </div>
+          <div class="pp-item">
+            <div class="pp-img" style="background-image:url('images/tarn_kayakers.jpg')" role="img" aria-label="Kayakistes sur le Tarn"></div>
+            <span>Rivières engagées</span>
+          </div>
+          <div class="pp-item">
+            <div class="pp-img" style="background-image:url('images/tarn_rapids1.jpg')" role="img" aria-label="Rapides du Tarn, eau vive sportive"></div>
+            <span>Eau vive</span>
+          </div>
+          <div class="pp-item">
+            <div class="pp-img" style="background-image:url('images/bivouac.jpg')" role="img" aria-label="Bivouac côtier en kayak de mer"></div>
+            <span>Bivouac côtier</span>
+          </div>
+          <div class="pp-item">
+            <div class="pp-img" style="background-image:url('images/beach.jpg')" role="img" aria-label="Kayaks de mer échoués sur la plage bretonne"></div>
+            <span>Expédition mer</span>
+          </div>
+        </div>
+
+        <div class="projet-items">
+          <div class="projet-item">
+            <i class="fa-solid fa-tent"></i>
+            <div><b>Bivouac kayak</b><span>Nuits sous tente ou en gîtes</span></div>
+          </div>
+          <div class="projet-item">
+            <i class="fa-solid fa-route"></i>
+            <div><b>Itinéraires multi-jours</b><span>Laïta, Aven, baie de Quiberon et au-delà</span></div>
+          </div>
+          <div class="projet-item">
+            <i class="fa-solid fa-people-group"></i>
+            <div><b>Groupes & séminaires</b><span>Expériences sur mesure pour vos équipes</span></div>
+          </div>
+          <div class="projet-item">
+            <i class="fa-solid fa-map-location-dot"></i>
+            <div><b>France entière</b><span>Selon le projet, partout où l'eau chante</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="projet-form-wrap r-card">
+        <h3 class="projet-form-title">Parlez-moi de votre projet</h3>
+        <form id="projetForm" class="bk-form" novalidate>
+          <div class="bk-row">
+            <div class="bk-field">
+              <label for="pNom">Nom <span>*</span></label>
+              <input type="text" id="pNom" name="last_name" placeholder="Votre nom" required/>
+              <span class="f-err"></span>
+            </div>
+            <div class="bk-field">
+              <label for="pPrenom">Prénom <span>*</span></label>
+              <input type="text" id="pPrenom" name="first_name" placeholder="Votre prénom" required/>
+              <span class="f-err"></span>
+            </div>
+          </div>
+          <div class="bk-row">
+            <div class="bk-field">
+              <label for="pMail">E-mail <span>*</span></label>
+              <input type="email" id="pMail" name="email" placeholder="votre@email.fr" required/>
+              <span class="f-err"></span>
+            </div>
+            <div class="bk-field">
+              <label for="pTel">Téléphone</label>
+              <input type="tel" id="pTel" name="phone" placeholder="06 XX XX XX XX"/>
+            </div>
+          </div>
+          <div class="bk-field bk-full">
+            <label for="pType">Type d'aventure envisagée</label>
+            <select id="pType" name="project_type">
+              <option value="" disabled selected>Choisir…</option>
+              <option value="bivouac-mer">Bivouac kayak de mer</option>
+              <option value="multi-jours-mer">Randonnée mer multi-jours</option>
+              <option value="surfski-waveski">Surfski / Waveski</option>
+              <option value="riviere">Randonnée rivière</option>
+              <option value="groupe">Sortie groupe / séminaire</option>
+              <option value="autre">Autre projet</option>
+            </select>
+          </div>
+          <div class="bk-field bk-full">
+            <label for="pMsg">Décrivez votre projet <span>*</span></label>
+            <textarea id="pMsg" name="message" rows="5" placeholder="Nombre de participants, durée souhaitée, dates envisagées, niveau, destinations rêvées…" required></textarea>
+            <span class="f-err"></span>
+          </div>
+          <button type="submit" class="btn btn-jade bk-submit" id="pSubmit">
+            <span class="btn-txt"><i class="fa-solid fa-paper-plane"></i> Envoyer mon projet</span>
+            <span class="btn-spin"><i class="fa-solid fa-circle-notch fa-spin"></i> Envoi…</span>
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="section partenaires-section" id="partenaires">
+  <div class="container">
+    <div class="section-head center">
+      <p class="section-eyebrow">Réseau Kan An Dour</p>
+      <h2 class="section-h2">Nos <em>Partenaires</em></h2>
+      <p class="section-sub">Un réseau de partenaires locaux sélectionnés pour compléter votre aventure.</p>
+    </div>
+    <div class="partners-block r-card">
+      <div class="pb-header"><i class="fa-solid fa-house"></i><h3>Logements partenaires</h3></div>
+      <div class="pb-grid">
+        <div class="pb-placeholder"><i class="fa-regular fa-image"></i><span>À venir...</span></div>
+        <div class="pb-placeholder"><i class="fa-regular fa-image"></i><span>À venir...</span></div>
+        <div class="pb-placeholder"><i class="fa-regular fa-image"></i><span>À venir...</span></div>
+      </div>
+    </div>
+    <div class="partners-block r-card">
+      <div class="pb-header"><i class="fa-solid fa-person-hiking"></i><h3>Activités partenaires</h3></div>
+      <div class="pb-grid">
+        <div class="pb-placeholder"><i class="fa-regular fa-image"></i><span>À venir...</span></div>
+        <div class="pb-placeholder"><i class="fa-regular fa-image"></i><span>À venir...</span></div>
+        <div class="pb-placeholder"><i class="fa-regular fa-image"></i><span>À venir...</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section contact-section bg-slate" id="contact">
+  <div class="container">
+
+    <div class="section-head center">
+      <p class="section-eyebrow light">Nous retrouver & nous contacter</p>
+      <h2 class="section-h2 light">Sur la Ria, sur le <em>Scorff</em></h2>
+    </div>
+
+    <div class="contact-layout">
+
+      <div class="ct-col">
+        <div class="ct-card r-card">
+          <h3><i class="fa-solid fa-address-card"></i> Coordonnées</h3>
+          <ul class="ct-list">
+            <li>
+              <i class="fa-solid fa-water"></i>
+              <div><b>Mer — Ria d'Etel</b><span>Sur la ria d'Etel, près de Carnac<br/>Base de départ : 1 Kergarnec, 56550 Locoal-Mendon</span></div>
+            </li>
+            <li>
+              <i class="fa-solid fa-tree"></i>
+              <div><b>Rivière — Scorff</b><span>Sur le Scorff, près de Plouay<br/>Forêt de Pont Calleck, 56240</span></div>
+            </li>
+            <li>
+              <i class="fa-solid fa-phone"></i>
+              <div><b>Téléphone</b><a href="tel:+33615943454">06 15 94 34 54</a></div>
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope"></i>
+              <div><b>E-mail</b><a href="mailto:contact.kanandour@gmail.com">contact.kanandour@gmail.com</a></div>
+            </li>
+          </ul>
+          <a href="tel:+33615943454" class="btn btn-jade ct-call"><i class="fa-solid fa-phone-volume"></i>Appeler maintenant</a>
+        </div>
+
+        <div class="ct-card r-card">
+          <h3><i class="fa-regular fa-clock"></i> Disponibilités</h3>
+          <div class="hours-block">
+            <div class="hours-zone-title"><i class="fa-solid fa-water"></i>Mer — Ria d'Etel<span class="hz-season">Avril → Octobre</span></div>
+            <ul class="hours-list" id="hoursListMer"></ul>
+            <div class="hours-badge" id="hoursBadgeMer"></div>
+          </div>
+          <div class="hours-block hours-block-2">
+            <div class="hours-zone-title"><i class="fa-solid fa-tree"></i>Rivière — Scorff<span class="hz-season">Octobre → Mai</span></div>
+            <p class="hours-scorff-note"><i class="fa-solid fa-droplet"></i>Sorties selon le niveau d'eau · Sur réservation uniquement</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="ct-col">
+        <div class="ct-card r-card ct-form-wrap" id="contact-form">
+          <h3><i class="fa-solid fa-comment-dots"></i> Envoyer un message</h3>
+          <form id="contactForm" class="ct-form" novalidate>
+            <div class="bk-field">
+              <label for="cNom">Nom complet <span>*</span></label>
+              <input type="text" id="cNom" name="contact_name" placeholder="Votre nom" required/>
+              <span class="f-err"></span>
+            </div>
+            <div class="bk-field">
+              <label for="cMail">E-mail <span>*</span></label>
+              <input type="email" id="cMail" name="contact_email" placeholder="votre@email.fr" required/>
+              <span class="f-err"></span>
+            </div>
+            <div class="bk-field">
+              <label for="cMsg">Message <span>*</span></label>
+              <textarea id="cMsg" name="contact_message" rows="5" placeholder="Votre question, demande de réservation, projet…" required></textarea>
+              <span class="f-err"></span>
+            </div>
+            <button type="submit" class="btn btn-jade bk-submit" id="ctSubmit">
+              <span class="btn-txt"><i class="fa-solid fa-paper-plane"></i> Envoyer</span>
+              <span class="btn-spin"><i class="fa-solid fa-circle-notch fa-spin"></i> Envoi…</span>
+            </button>
+          </form>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="map-card-wrap r-card">
+      <div id="leafMap"></div>
+      <div class="map-overlay-card">
+        <i class="fa-solid fa-anchor"></i>
+        <strong>Kan An Dour</strong>
+        <span>1 Kergarnec, 56550 Locoal-Mendon</span>
+        <a href="https://maps.google.com/?q=1+Kergarnec,+56550+Locoal-Mendon" target="_blank" rel="noopener" class="btn btn-jade btn-sm"><i class="fa-solid fa-diamond-turn-right"></i>Itinéraire</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="ft-body">
+    <div class="container">
+      <div class="ft-grid">
+        <div class="ft-brand-col">
+          <a href="#accueil" class="brand ft-brand">
+            <div class="brand-icon"><svg viewBox="0 0 44 32" fill="none"><path d="M3 22 C10 8 22 3 41 12" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/><path d="M22 16 L32 3 M22 16 L13 26" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22" cy="16" r="3.5" fill="currentColor" opacity="0.5"/><path d="M2 26 Q14 22 22 24 Q30 26 42 22" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" opacity="0.35"/></svg></div>
+            <div class="brand-name"><span class="brand-main">Kan An Dour</span><span class="brand-sub">Le chant de l'eau · Slow trip en Kayak</span></div>
+          </a>
+          <p class="ft-tagline">Slow trip en Kayak · Ria d'Etel & Pont Calleck<br/>1 Kergarnec, 56550 Locoal-Mendon</p>
+        </div>
+        <nav class="ft-nav-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#presentation">Présentation</a></li>
+            <li><a href="#mer">Kayak de Mer</a></li>
+            <li><a href="#riviere">Kayak de Rivière</a></li>
+            <li><a href="#tarifs">Tarifs</a></li>
+            <li><a href="#projet">Projet sur mesure</a></li>
+            <li><a href="#partenaires">Partenaires</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="ft-info-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><i class="fa-solid fa-water"></i>1 Kergarnec, 56550 Locoal-Mendon</li>
+            <li><i class="fa-solid fa-tree"></i>Pont Calleck · Scorff · Plouay</li>
+            <li><a href="tel:+33615943454"><i class="fa-solid fa-phone"></i>06 15 94 34 54</a></li>
+            <li><a href="mailto:contact.kanandour@gmail.com"><i class="fa-solid fa-envelope"></i>contact.kanandour@gmail.com</a></li>
+          </ul>
+        </div>
+        <div class="ft-cert-col">
+          <h4>Certifications</h4>
+          <div class="ft-certs">
+            <div class="ft-cert"><i class="fa-solid fa-medal"></i>Diplômé d'État</div>
+            <div class="ft-cert"><i class="fa-solid fa-leaf"></i>Natura 2000</div>
+            <div class="ft-cert"><i class="fa-solid fa-certificate"></i>50 ans XP</div>
+            <div class="ft-cert"><i class="fa-solid fa-umbrella"></i>Assuré RC</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="ft-bottom">
+    <div class="container ft-bottom-in">
+      <span>© <span id="ftYear"></span> Kan An Dour · Le chant de l'eau — Morbihan, Bretagne</span>
+      <div class="ft-legal"><a href="#">Mentions légales</a><a href="#">Confidentialité</a></div>
+    </div>
+  </div>
+</footer>
+
+<a href="tel:+33615943454" class="mob-call" id="mobCall"><i class="fa-solid fa-phone"></i><span>Appeler</span></a>
+<button class="back-top" id="backTop"><i class="fa-solid fa-chevron-up"></i></button>
+<div class="toast-notif" id="toastNotif"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
